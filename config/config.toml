@@ -39,3 +39,15 @@ filter_filler_words = true
 "walks type" = "VoxType"
 "vox type" = "VoxType"
 "box type" = "VoxType"
+
+# Work vocabulary (mishearings captured from real Parakeet samples). Matching
+# is a case-insensitive substring match, so keys must not occur inside real words
+# (e.g. "audible" and "audiobook" are deliberately left out).
+"anirac" = "Anera"
+"anira" = "Anera"
+"enira" = "Anera"
+"aneira" = "Anera"
+"annera" = "Anera"
+"audobook" = "orderbook"
+"audo book" = "orderbook"
+"order book" = "orderbook"
