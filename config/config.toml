@@ -42,12 +42,14 @@ filter_filler_words = true
 
 # Work vocabulary (mishearings captured from real Parakeet samples). Matching
 # is a case-insensitive substring match, so keys must not occur inside real words
-# (e.g. "audible" and "audiobook" are deliberately left out).
+# (e.g. "audiobook" is deliberately left out; "audible" is included on request,
+# so the real word "audible"/"inaudible" will be rewritten too).
 "anirac" = "Anera"
 "anira" = "Anera"
 "enira" = "Anera"
 "aneira" = "Anera"
 "annera" = "Anera"
 "audobook" = "orderbook"
+"audible" = "orderbook"
 "audo book" = "orderbook"
 "order book" = "orderbook"
